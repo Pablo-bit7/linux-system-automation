@@ -14,7 +14,7 @@ The scripts focus on improving system security, reducing manual configuration, a
 
 ## Key Features
 
-### 🔐 Firewall Hardening (UFW)
+### Firewall Hardening (UFW)
 - Enforces default deny-all incoming traffic policy  
 - Allows only essential ports (SSH, HTTP, HTTPS)  
 - Provides a secure baseline for server environments  
